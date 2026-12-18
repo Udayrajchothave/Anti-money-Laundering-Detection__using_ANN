@@ -1,0 +1,7 @@
+# Extra packages for train.py and the notebook
+-r requirements.txt
+kagglehub
+optuna
+matplotlib>=3.8
+seaborn>=0.13
+notebook
